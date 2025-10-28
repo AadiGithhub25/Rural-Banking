@@ -1,0 +1,10 @@
+﻿# Mark Python as the primary language
+*.py linguist-language=Python
+
+# Exclude output/generated files from language stats
+outputs/* linguist-vendored
+*.html linguist-vendored
+*.htm linguist-vendored
+
+# Include important files
+*.md linguist-documentation=false
